@@ -1,0 +1,31 @@
+ name: probe
+   # T6 external prober: GitHub-hosted (off-cluster by construction), every 5 min.
+   # A down site is committed as data (probe.sh exits 0); a red run means the
+   # PROBER broke. Manual runs supported for simulated-down drills.
+
+   on:
+     schedule:
+       - cron: "*/5 * * * *"
+     workflow_dispatch:
+
+   permissions:
+     contents: write
+
+   concurrency:
+     group: probe
+     cancel-in-progress: false
+
+   jobs:
+     probe:
+       runs-on: ubuntu-latest
+       steps:
+         - uses: actions/checkout@v4
+         - name: Probe public endpoints
+           run: bash probe.sh .
+         - name: Commit results
+           run: |
+             git config user.name "portfolio-prober"
+             git config user.email "portfolio-prober@users.noreply.github.com"
+             git add status.json history.jsonl
+             git diff --cached --quiet || git commit -m "probe: $(date -u +%FT%TZ)"
+             git push
