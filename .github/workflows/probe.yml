@@ -1,4 +1,4 @@
- name: probe
+name: probe
    # T6 external prober: GitHub-hosted (off-cluster by construction), every 5 min.
    # A down site is committed as data (probe.sh exits 0); a red run means the
    # PROBER broke. Manual runs supported for simulated-down drills.
