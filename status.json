@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T19:59:39Z",
+  "generated_at": "2026-11-29T20:12:45Z",
   "prober": {
     "name": "portfolio-status",
-    "run_id": "46303936629",
+    "run_id": "46305200476",
     "runner": "github-hosted"
   },
   "checks": [
@@ -12,21 +12,24 @@
       "url": "https://portfolio.athanor.fyi/",
       "ok": false,
       "http_code": 403,
-      "time_ms": 81
+      "time_ms": 223,
+      "body_hint": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
     },
     {
       "name": "/about",
       "url": "https://portfolio.athanor.fyi/about",
       "ok": false,
       "http_code": 403,
-      "time_ms": 41
+      "time_ms": 41,
+      "body_hint": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
     },
     {
       "name": "/colophon",
       "url": "https://portfolio.athanor.fyi/colophon",
       "ok": false,
       "http_code": 403,
-      "time_ms": 48
+      "time_ms": 39,
+      "body_hint": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
     }
   ],
   "summary": {
