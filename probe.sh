@@ -27,7 +27,7 @@ TMP_BODIES="$(mktemp -d)"
 for path in "${TARGETS[@]}"; do
   url="${BASE_URL}${path}"
   body_file="$TMP_BODIES/$(echo "$path" | tr '/' '_').body"
-  if out="$(curl -sS -o "$body_file" -w '%{http_code} %{time_total}' --max-time "$MAX_TIME" "$url" 2>/dev/null)"; then
+  if out="$(curl -sS -o "$body_file" ${PROBE_KEY:+-H "X-Probe-Key: $PROBE_KEY"} -w '%{http_code} %{time_total}' --max-time "$MAX_TIME" "$url" 2>/dev/null)"; then
     code="${out%% *}"
     total="${out##* }"
   else
