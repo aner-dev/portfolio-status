@@ -25,6 +25,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Probe public endpoints
+        env:
+          PROBE_KEY: ${{ secrets.PROBE_KEY }}
         run: bash probe.sh .
       - name: Commit results
         run: |
