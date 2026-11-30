@@ -8,3 +8,4 @@
 {"t": "2026-11-30T16:41:19Z", "run_id": "46464718687", "ok": false, "failing": ["/", "/about", "/colophon"], "codes": {"/": 403, "/about": 403, "/colophon": 403}}
 {"t": "2026-11-30T16:43:09Z", "run_id": "46464990598", "ok": false, "failing": ["/", "/about", "/colophon"], "codes": {"/": 403, "/about": 403, "/colophon": 403}}
 {"t": "2026-11-30T16:50:22Z", "run_id": "46466457343", "ok": true, "failing": [], "codes": {"/": 200, "/about": 308, "/colophon": 308}}
+{"t": "2026-11-30T23:40:19Z", "run_id": "46538657800", "ok": false, "failing": ["/", "/about", "/colophon"], "codes": {"/": 530, "/about": 530, "/colophon": 530}}
