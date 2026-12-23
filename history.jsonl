@@ -69,3 +69,4 @@
 {"t": "2026-12-22T09:36:52Z", "run_id": "51024001969", "ok": false, "failing": ["/", "/about", "/colophon"], "codes": {"/": 530, "/about": 530, "/colophon": 530}}
 {"t": "2026-12-22T17:10:28Z", "run_id": "51119180333", "ok": true, "failing": [], "codes": {"/": 200, "/about": 308, "/colophon": 308}}
 {"t": "2026-12-22T21:54:35Z", "run_id": "51179731313", "ok": true, "failing": [], "codes": {"/": 200, "/about": 308, "/colophon": 308}}
+{"t": "2026-12-23T01:49:45Z", "run_id": "51222088509", "ok": false, "failing": ["/", "/about", "/colophon"], "codes": {"/": 530, "/about": 530, "/colophon": 530}}
