@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T01:49:45Z",
+  "generated_at": "2026-12-23T07:54:50Z",
   "prober": {
     "name": "portfolio-status",
-    "run_id": "51222088509",
+    "run_id": "51280670195",
     "runner": "github-hosted"
   },
   "checks": [
@@ -12,7 +12,7 @@
       "url": "https://portfolio.athanor.fyi/",
       "ok": false,
       "http_code": 530,
-      "time_ms": 397,
+      "time_ms": 77,
       "body_hint": "error code: 1033\n"
     },
     {
@@ -20,7 +20,7 @@
       "url": "https://portfolio.athanor.fyi/about",
       "ok": false,
       "http_code": 530,
-      "time_ms": 82,
+      "time_ms": 42,
       "body_hint": "error code: 1033\n"
     },
     {
@@ -28,7 +28,7 @@
       "url": "https://portfolio.athanor.fyi/colophon",
       "ok": false,
       "http_code": 530,
-      "time_ms": 60,
+      "time_ms": 42,
       "body_hint": "error code: 1033\n"
     }
   ],
