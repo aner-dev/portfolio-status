@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T23:46:50Z",
+  "generated_at": "2026-12-28T03:22:36Z",
   "prober": {
     "name": "portfolio-status",
-    "run_id": "52190221163",
+    "run_id": "52216349210",
     "runner": "github-hosted"
   },
   "checks": [
@@ -12,7 +12,7 @@
       "url": "https://portfolio.athanor.fyi/",
       "ok": false,
       "http_code": 530,
-      "time_ms": 105,
+      "time_ms": 108,
       "body_hint": "error code: 1033\n"
     },
     {
@@ -20,7 +20,7 @@
       "url": "https://portfolio.athanor.fyi/about",
       "ok": false,
       "http_code": 530,
-      "time_ms": 42,
+      "time_ms": 41,
       "body_hint": "error code: 1033\n"
     },
     {
